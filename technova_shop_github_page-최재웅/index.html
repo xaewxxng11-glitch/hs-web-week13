@@ -15,14 +15,14 @@
 </style>
 </head>
 <body>
-<div class="topline"><div class="wrap"><span>🎁 <b>지금 가입하면 10,000P 웰컴 포인트</b> + 전 상품 구매 사은품 증정</span><span id="topUser">로그인　|　회원가입　|　고객센터</span></div></div>
+<div class="topline"><div class="wrap"><span>🎁 <b>지금 가입하면 3,000P 웰컴 포인트</b> + 전 상품 구매 사은품 증정</span><span id="topUser">로그인 | 회원가입 | 고객센터</span></div></div>
 <header class="header"><div class="wrap headrow"><div><div class="logo"><span>TN</span> TechNova</div><div class="tag">TECH FOR A BETTER TOMORROW</div></div><div class="search"><input id="searchInput" placeholder="찾으시는 상품을 검색해보세요"><button id="searchBtn">⌕</button></div><div class="head-actions"><button id="accountBtn">♙ 마이페이지</button><button id="cartBtn">🛒 장바구니 <span class="cart-count" id="cartCount">0</span></button></div></div><nav class="nav"><div class="wrap"><button class="active" data-cat="전체">전체</button><button data-cat="스마트폰">스마트폰</button><button data-cat="노트북">노트북</button><button data-cat="태블릿">태블릿</button><button data-cat="컴퓨터">컴퓨터</button><button data-cat="주변기기">주변기기</button><button data-cat="이벤트">이벤트</button><button id="memberNav">멤버십</button></div></nav></header>
 <main>
 <section class="hero" aria-label="메인 프로모션">
-<div class="hero-slide active" style="background-image:url('img/hero-1.webp')"><div class="hero-copy"><div class="eyebrow">TECHNOLOGY, MADE PERSONAL</div><h1>더 스마트한 일상,<br><em>TechNova와 함께</em></h1><p>새로운 디바이스로 시작하는 특별한 경험</p><button class="primary" onclick="document.getElementById('productsSection').scrollIntoView()">지금 쇼핑하기　→</button></div></div>
-<div class="hero-slide" style="background-image:url('img/hero-2.webp')"><div class="hero-copy"><div class="eyebrow">YOUR NEXT UPGRADE</div><h1>기술의 차이가 만드는<br><em>새로운 가능성</em></h1><p>스마트폰부터 나만의 데스크톱까지 한 곳에서</p><button class="primary" onclick="setCategory('노트북')">기획전 둘러보기　→</button></div></div>
-<div class="hero-slide" style="background-image:url('img/hero-3.webp')"><div class="hero-copy"><div class="eyebrow">MEMBERSHIP BENEFIT</div><h1>구매할수록 커지는<br><em>포인트 혜택</em></h1><p>회원 등급에 따라 최대 5% 포인트 적립</p><button class="primary" onclick="openModal('authModal')">회원 혜택 받기　→</button></div></div>
-<div class="hero-slide" style="background-image:url('img/hero-4.webp')"><div class="hero-copy"><div class="eyebrow">A LITTLE EXTRA FOR YOU</div><h1>모든 상품 구매 시<br><em>사은품은 기본</em></h1><p>키보드 또는 마우스를 랜덤으로 증정해요</p><button class="primary" onclick="document.getElementById('productsSection').scrollIntoView()">사은품 상품 보기　→</button></div></div>
+<div class="hero-slide active" style="background-image:url('img/hero-1.webp')"><div class="hero-copy"><div class="eyebrow">TECHNOLOGY, MADE PERSONAL</div><h1>더 스마트한 일상,<br><em>TechNova와 함께</em></h1><p>새로운 디바이스로 시작하는 특별한 경험</p><button class="primary" onclick="document.getElementById('productsSection').scrollIntoView()">지금 쇼핑하기 →</button></div></div>
+<div class="hero-slide" style="background-image:url('img/hero-2.webp')"><div class="hero-copy"><div class="eyebrow">YOUR NEXT UPGRADE</div><h1>기술의 차이가 만드는<br><em>새로운 가능성</em></h1><p>스마트폰부터 나만의 데스크톱까지 한 곳에서</p><button class="primary" onclick="setCategory('노트북')">기획전 둘러보기 →</button></div></div>
+<div class="hero-slide" style="background-image:url('img/hero-3.webp')"><div class="hero-copy"><div class="eyebrow">MEMBERSHIP BENEFIT</div><h1>구매할수록 커지는<br><em>포인트 혜택</em></h1><p>회원 등급에 따라 최대 5% 포인트 적립</p><button class="primary" onclick="openAuthModal('join')">회원 혜택 받기 →</button></div></div>
+<div class="hero-slide" style="background-image:url('img/hero-4.webp')"><div class="hero-copy"><div class="eyebrow">A LITTLE EXTRA FOR YOU</div><h1>모든 상품 구매 시<br><em>사은품은 기본</em></h1><p>키보드 또는 마우스를 랜덤으로 증정해요</p><button class="primary" onclick="document.getElementById('productsSection').scrollIntoView()">사은품 상품 보기 →</button></div></div>
 <button class="hero-arrow prev" id="prevSlide">‹</button><button class="hero-arrow next" id="nextSlide">›</button><div class="dots" id="heroDots"><button class="on"></button><button></button><button></button><button></button></div>
 </section>
 <div class="wrap"><section class="benefits">
@@ -33,17 +33,20 @@
 </div></section>
 <section class="section" id="productsSection"><div class="section-head"><div><h2 id="productHeading">지금 가장 인기 있는 상품</h2><p>TechNova가 엄선한 인기 디바이스를 만나보세요.</p></div><button class="more" onclick="setCategory('전체')">전체 상품 보기 →</button></div>
 <div class="shop-layout"><div><div class="filters"><button class="filter active" data-sort="popular">인기순</button><button class="filter" data-sort="low">낮은 가격순</button><button class="filter" data-sort="high">높은 가격순</button><button class="filter" data-sort="new">신상품순</button></div><div class="products" id="productGrid"></div></div>
-<aside class="sidebar"><div class="side-card"><h3>👑 회원 등급 안내</h3><div class="tier-row"><span><span class="tier-icon">🥉</span>일반 회원</span><small>구매 시 1% 적립</small></div><div class="tier-row"><span><span class="tier-icon">🥈</span>실버 회원</span><small>구매 시 2% 적립</small></div><div class="tier-row"><span><span class="tier-icon">🥇</span>골드 회원</span><small>구매 시 3% 적립</small></div><div class="tier-row"><span><span class="tier-icon">👑</span>VIP 회원</span><small>구매 시 5% 적립</small></div><button class="primary" style="width:100%;margin-top:15px" onclick="openModal('authModal')">회원가입하고 10,000P 받기</button></div><div class="promo-card"><div class="eyebrow">SPECIAL GIFT EVENT</div><h3>모든 상품 구매 시<br><strong>키보드 or 마우스</strong></h3><p>결제 완료 즉시 사은품을 준비해 드려요.</p><div class="giftbig">🎁 ⌨️ 🖱️</div></div><div class="side-card"><h3>내 포인트</h3><div id="pointInfo" class="muted">로그인 후 나의 포인트와 등급을 확인하세요.</div><button class="filter" id="sideAuthBtn" style="width:100%;margin-top:12px" onclick="openModal('authModal')">로그인 / 회원가입</button></div></aside></div>
+<aside class="sidebar"><div class="side-card"><h3>👑 회원 등급 안내</h3><div class="tier-row"><span><span class="tier-icon">🥉</span>WELCOME</span><small>구매 시 1% 적립</small></div><div class="tier-row"><span><span class="tier-icon">🥈</span>SILVER</span><small>구매 시 2% 적립</small></div><div class="tier-row"><span><span class="tier-icon">🥇</span>GOLD</span><small>구매 시 3% 적립</small></div><div class="tier-row"><span><span class="tier-icon">👑</span>VIP</span><small>구매 시 5% 적립</small></div><button class="primary" style="width:100%;margin-top:15px" onclick="openAuthModal('join')">회원가입하고 3,000P 받기</button></div><div class="promo-card"><div class="eyebrow">SPECIAL GIFT EVENT</div><h3>모든 상품 구매 시<br><strong>키보드 or 마우스</strong></h3><p>결제 완료 즉시 사은품을 준비해 드려요.</p><div class="giftbig">🎁 ⌨️ 🖱️</div></div><div class="side-card"><h3>내 포인트</h3><div id="pointInfo" class="muted">로그인 후 나의 포인트와 등급을 확인하세요.</div><button class="filter" id="sideAuthBtn" style="width:100%;margin-top:12px" onclick="openAuthModal('login')">로그인 / 회원가입</button></div></aside></div>
 <div class="gift-banner"><div><div class="eyebrow">THANK YOU GIFT</div><h2>지금 구매하면 <strong>키보드 또는 마우스</strong> 증정!</h2><p>어떤 상품을 선택해도 구매 감사 사은품이 함께합니다.</p></div></div>
 </section>
-<section class="section" id="membership"><div class="section-head"><div><h2>멤버십 등급별 혜택</h2><p>누적 구매 금액에 따라 더 커지는 포인트 혜택</p></div></div><div class="members"><div class="member"><div class="crown">🥉</div><h3>일반 회원</h3><strong>1%</strong><p>가입 즉시 / 웰컴 10,000P</p></div><div class="member"><div class="crown">🥈</div><h3>실버 회원</h3><strong>2%</strong><p>누적 구매 50만원 이상</p></div><div class="member"><div class="crown">🥇</div><h3>골드 회원</h3><strong>3%</strong><p>누적 구매 150만원 이상</p></div><div class="member"><div class="crown">👑</div><h3>VIP 회원</h3><strong>5%</strong><p>누적 구매 300만원 이상</p></div></div></section>
+<section class="section" id="membership"><div class="section-head"><div><h2>멤버십 등급별 혜택</h2><p>누적 구매 금액에 따라 더 커지는 포인트 혜택</p></div></div><div class="members"><div class="member"><div class="crown">🥉</div><h3>WELCOME</h3><strong>1%</strong><p>가입 즉시 / 웰컴 3,000P</p></div><div class="member"><div class="crown">🥈</div><h3>SILVER</h3><strong>2%</strong><p>실버 등급 혜택</p></div><div class="member"><div class="crown">🥇</div><h3>GOLD</h3><strong>3%</strong><p>골드 등급 혜택</p></div><div class="member"><div class="crown">👑</div><h3>VIP</h3><strong>5%</strong><p>VIP 등급 혜택</p></div></div></section>
 <section class="section"><div class="section-head"><div><h2>간편한 구매 과정</h2><p>몇 단계만으로 간편하게 쇼핑을 완료하세요.</p></div></div><div class="steps"><div class="step"><span>♙</span><b>01 회원가입</b><small>회원 혜택과 포인트 시작</small></div><div class="step"><span>⌕</span><b>02 상품 선택</b><small>원하는 디바이스 담기</small></div><div class="step"><span>▣</span><b>03 결제하기</b><small>안전한 온라인 결제 진행</small></div><div class="step"><span>🎁</span><b>04 사은품 받기</b><small>키보드 또는 마우스 증정</small></div></div></section>
 </div></main>
-<footer class="footer"><div class="wrap footer-grid"><div><div class="logo"><span>TN</span> TechNova</div><p>더 스마트한 일상을 만드는 테크 스토어<br>좋은 기술과 좋은 경험을 연결합니다.</p></div><div><b>고객센터</b><p>1588-1234<br>평일 09:00 - 18:00<br>주말 및 공휴일 휴무</p></div><div><b>이용 안내</b><p>이용약관　|　개인정보처리방침<br>배송 및 반품 안내<br>자주 묻는 질문</p></div><div><b>TechNova 안내</b><p>Supabase 클라우드 데이터베이스 연동 스토어<br>회원 인증, 상품 조회, 주문 내역 실시간 저장<br>© 2026 TechNova</p></div></div></footer>
+<footer class="footer"><div class="wrap footer-grid"><div><div class="logo"><span>TN</span> TechNova</div><p>더 스마트한 일상을 만드는 테크 스토어<br>좋은 기술과 좋은 경험을 연결합니다.</p></div><div><b>고객센터</b><p>1588-1234<br>평일 09:00 - 18:00<br>주말 및 공휴일 휴무</p></div><div><b>이용 안내</b><p>이용약관 | 개인정보처리방침<br>배송 및 반품 안내<br>자주 묻는 질문</p></div><div><b>TechNova 안내</b><p>Supabase 클라우드 데이터베이스 연동 스토어<br>회원 인증, 상품 조회, 주문 내역 실시간 저장<br>© 2026 TechNova</p></div></div></footer>
+
 <div class="modal-backdrop" id="authModal"><div class="modal"><div class="modal-head"><h2 id="authTitle">TechNova 회원 로그인</h2><button class="close" onclick="closeModal('authModal')">×</button></div><div class="filters"><button class="filter active" id="loginTab" onclick="authMode('login')">로그인</button><button class="filter" id="joinTab" onclick="authMode('join')">회원가입</button></div><div id="authFields"></div><p class="muted">Supabase Auth를 통해 안전하게 계정이 관리됩니다.</p><div class="modal-actions"><button class="primary" id="authSubmit">로그인</button></div></div></div>
 <div class="modal-backdrop" id="cartModal"><div class="modal"><div class="modal-head"><h2>장바구니</h2><button class="close" onclick="closeModal('cartModal')">×</button></div><div id="cartContents"></div><div class="total-line"><span>총 상품 금액</span><span id="cartTotal">0원</span></div><p class="muted">모든 상품 구매 시 키보드 또는 마우스 사은품이 증정됩니다.</p><div class="modal-actions"><button onclick="closeModal('cartModal')">쇼핑 계속하기</button><button class="primary" onclick="startCheckout()">주문 / 결제하기</button></div></div></div>
 <div class="modal-backdrop" id="checkoutModal"><div class="modal"><div class="modal-head"><h2>주문 및 결제</h2><button class="close" onclick="closeModal('checkoutModal')">×</button></div><div id="checkoutContent"></div></div></div>
+<div class="modal-backdrop" id="accountModal"><div class="modal"><div class="modal-head"><h2>마이페이지</h2><button class="close" onclick="closeModal('accountModal')">×</button></div><div id="accountContent"></div></div></div>
 <div class="toast" id="toast"></div>
+
 <script>
 const SUPABASE_URL = 'https://wecmlvloukckxeeijalj.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_8wb4DPtnEOqI7RLUq0zUdg_JY-1hTP3';
@@ -62,10 +65,10 @@ const fallbackProducts = [
 
 let products = [];
 const tiers = [
-  {name:"일반", rate:0.01, min:0},
-  {name:"실버", rate:0.02, min:500000},
-  {name:"골드", rate:0.03, min:1500000},
-  {name:"VIP",  rate:0.05, min:3000000}
+  {code:"WELCOME", label:"WELCOME", rate:0.01},
+  {code:"SILVER",  label:"SILVER",  rate:0.02},
+  {code:"GOLD",    label:"GOLD",    rate:0.03},
+  {code:"VIP",     label:"VIP",     rate:0.05}
 ];
 
 let category = "전체";
@@ -86,29 +89,123 @@ function toast(msg) {
 function openModal(id) { document.getElementById(id).classList.add("show"); }
 function closeModal(id) { document.getElementById(id).classList.remove("show"); }
 
-// ② 상품 목록을 shop_products 에서 읽어오기
+function openAuthModal(mode = "login") {
+  authMode(mode);
+  openModal("authModal");
+}
+
+// ① 회원가입 · 로그인은 Supabase Auth 로 처리 (가입 시 이름 · 연락처 메타데이터 전달)
+function authMode(mode) {
+  authCurrent = mode;
+  const isJoin = mode === "join";
+  document.getElementById("authTitle").textContent = isJoin ? "TechNova 회원가입" : "TechNova 회원 로그인";
+  document.getElementById("loginTab").classList.toggle("active", !isJoin);
+  document.getElementById("joinTab").classList.toggle("active", isJoin);
+  document.getElementById("authSubmit").textContent = isJoin ? "회원가입" : "로그인";
+
+  document.getElementById("authFields").innerHTML = isJoin ? `
+    <div class="field"><label>이름</label><input id="authName" type="text" placeholder="홍길동"></div>
+    <div class="field"><label>연락처</label><input id="authPhone" type="tel" placeholder="010-1234-5678"></div>
+    <div class="field"><label>이메일</label><input id="authEmail" type="email" placeholder="user@example.com"></div>
+    <div class="field"><label>비밀번호 (6자 이상)</label><input id="authPassword" type="password" placeholder="비밀번호 입력"></div>
+  ` : `
+    <div class="field"><label>이메일</label><input id="authEmail" type="email" placeholder="user@example.com"></div>
+    <div class="field"><label>비밀번호</label><input id="authPassword" type="password" placeholder="비밀번호 입력"></div>
+  `;
+}
+
+async function handleAuthSubmit() {
+  const email = document.getElementById("authEmail")?.value.trim();
+  const password = document.getElementById("authPassword")?.value || "";
+  if (!email || !password) {
+    toast("이메일과 비밀번호를 입력해주세요.");
+    return;
+  }
+
+  const btn = document.getElementById("authSubmit");
+  btn.disabled = true;
+
+  try {
+    if (authCurrent === "join") {
+      const name = document.getElementById("authName")?.value.trim() || "";
+      const phone = document.getElementById("authPhone")?.value.trim() || "";
+      if (!name || !phone) {
+        toast("이름과 연락처를 입력해주세요.");
+        btn.disabled = false;
+        return;
+      }
+
+      const { data, error } = await db.auth.signUp({
+        email,
+        password,
+        options: {
+          data: { name, phone }
+        }
+      });
+      if (error) throw error;
+
+      if (data.user && data.session) {
+        await db.from("shop_profiles")
+          .update({ name, phone })
+          .eq("id", data.user.id);
+        currentUser = data.user;
+        await fetchUserProfile(data.user);
+        closeModal("authModal");
+        toast("회원가입이 완료되었습니다!");
+      } else {
+        closeModal("authModal");
+        toast("가입 확인 메일을 확인한 뒤 로그인해주세요.");
+      }
+    } else {
+      const { data, error } = await db.auth.signInWithPassword({ email, password });
+      if (error) throw error;
+      currentUser = data.user;
+      await fetchUserProfile(data.user);
+      closeModal("authModal");
+      toast("로그인되었습니다.");
+    }
+  } catch (err) {
+    toast(err.message || "인증 처리 중 오류가 발생했습니다.");
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+async function handleLogout() {
+  await db.auth.signOut();
+  currentUser = null;
+  userProfile = null;
+  closeModal("accountModal");
+  updateUserUI();
+  renderProducts();
+  toast("로그아웃되었습니다.");
+}
+
+// ② 상품 목록은 shop_products 에서 읽어오기
 async function loadProducts() {
   const grid = document.getElementById("productGrid");
   grid.innerHTML = '<div class="empty">상품 목록을 불러오는 중입니다...</div>';
   try {
     const { data, error } = await db
-      .from('shop_products')
-      .select('*')
-      .order('id', { ascending: true });
+      .from("shop_products")
+      .select("id, name, category, price, stock, image_url, is_active, created_at")
+      .eq("is_active", true)
+      .order("id", { ascending: true });
 
     if (error) throw error;
     if (data && data.length > 0) {
       products = data.map((item, idx) => ({
         id: item.id,
         name: item.name,
-        brand: item.brand || "TECHNOVA",
-        category: item.category || item.cat || "전체",
+        brand: item.category || "TECHNOVA",
+        category: item.category || "전체",
         price: Number(item.price || 0),
-        old_price: Number(item.old_price || item.old || item.price || 0),
-        emoji: item.emoji || "📦",
-        image_url: item.image_url || item.img || "",
-        tag: item.tag || "BEST",
-        created_order: item.created_order ?? (data.length - idx),
+        stock: Number(item.stock ?? 0),
+        old_price: 0,
+        emoji: "📦",
+        image_url: item.image_url || "",
+        tag: Number(item.stock ?? 0) <= 0 ? "품절" : "SHOP",
+        created_order: idx + 1,
         created_at: item.created_at || ""
       }));
     } else {
@@ -165,12 +262,8 @@ function renderProducts() {
 
 // ④ 로그인한 회원의 등급 · 포인트는 shop_profiles 에서 조회
 function getTierInfo() {
-  if (userProfile && userProfile.tier) {
-    const found = tiers.find(t => t.name === userProfile.tier || (t.name + " 회원") === userProfile.tier);
-    if (found) return found;
-  }
-  let amount = Number(userProfile?.total_spent || 0);
-  return [...tiers].reverse().find(t => amount >= t.min) || tiers[0];
+  const grade = userProfile?.grade || "WELCOME";
+  return tiers.find(t => t.code === grade) || tiers[0];
 }
 function getRate() {
   return currentUser ? getTierInfo().rate : 0.01;
@@ -184,49 +277,92 @@ async function fetchUserProfile(user) {
     return;
   }
   try {
-    let { data, error } = await db
-      .from('shop_profiles')
-      .select('*')
-      .eq('id', user.id)
+    const { data, error } = await db
+      .from("shop_profiles")
+      .select("id, email, name, phone, grade, points, role")
+      .eq("id", user.id)
       .maybeSingle();
 
     if (error) throw error;
-
-    // 프로필 레코드가 없으면 자동 생성 (트리거 미설정 대비)
-    if (!data) {
-      const meta = user.user_metadata || {};
-      const newProfile = {
-        id: user.id,
-        email: user.email,
-        name: meta.name || user.email.split('@')[0],
-        phone: meta.phone || '',
-        tier: '일반',
-        points: 10000,
-        total_spent: 0
-      };
-      const { data: inserted, error: insertErr } = await db
-        .from('shop_profiles')
-        .upsert(newProfile)
-        .select()
-        .single();
-      data = insertErr ? newProfile : inserted;
-    }
-    userProfile = data;
+    userProfile = data || {
+      id: user.id,
+      email: user.email,
+      name: user.user_metadata?.name || user.email.split("@")[0],
+      phone: user.user_metadata?.phone || "",
+      grade: "WELCOME",
+      points: 3000,
+      role: "member"
+    };
   } catch (err) {
     console.warn("shop_profiles 조회 오류:", err.message);
-    const meta = user.user_metadata || {};
     userProfile = {
       id: user.id,
       email: user.email,
-      name: meta.name || user.email.split('@')[0],
-      phone: meta.phone || '',
-      tier: '일반',
-      points: 10000,
-      total_spent: 0
+      name: user.user_metadata?.name || user.email.split("@")[0],
+      phone: user.user_metadata?.phone || "",
+      grade: "WELCOME",
+      points: 3000,
+      role: "member"
     };
   }
   updateUserUI();
   renderProducts();
+}
+
+function updateUserUI() {
+  const topUser = document.getElementById("topUser");
+  const pointInfo = document.getElementById("pointInfo");
+  const sideAuthBtn = document.getElementById("sideAuthBtn");
+
+  if (currentUser && userProfile) {
+    const grade = userProfile.grade || "WELCOME";
+    const points = Number(userProfile.points ?? 0).toLocaleString("ko-KR");
+    const displayName = userProfile.name || currentUser.email;
+    topUser.innerHTML = `<b>${displayName}</b> (${grade} · ${points}P) | <span style="cursor:pointer" onclick="openAccountModal()">마이페이지</span> | <span style="cursor:pointer" onclick="handleLogout()">로그아웃</span>`;
+    pointInfo.innerHTML = `
+      <div><b>${displayName}</b> 님</div>
+      <div style="margin-top:6px">회원 등급: <b style="color:#c5a0ff">${grade}</b> (${Math.round(getRate() * 100)}% 적립)</div>
+      <div style="margin-top:4px">보유 포인트: <b style="color:#f6c65b">${points}P</b></div>
+    `;
+    sideAuthBtn.textContent = "내 정보 / 주문내역 보기";
+    sideAuthBtn.onclick = openAccountModal;
+  } else {
+    topUser.innerHTML = `<span style="cursor:pointer" onclick="openAuthModal('login')">로그인</span> | <span style="cursor:pointer" onclick="openAuthModal('join')">회원가입</span> | 고객센터`;
+    pointInfo.innerHTML = "로그인 후 나의 포인트와 등급을 확인하세요.";
+    sideAuthBtn.textContent = "로그인 / 회원가입";
+    sideAuthBtn.onclick = () => openAuthModal("login");
+  }
+}
+
+async function openAccountModal() {
+  if (!currentUser) {
+    openAuthModal("login");
+    return;
+  }
+  await fetchUserProfile(currentUser);
+  const { data: orders } = await db
+    .from("shop_orders")
+    .select("id, total, status, created_at")
+    .eq("user_id", currentUser.id)
+    .order("created_at", { ascending: false });
+
+  const orderHtml = (orders && orders.length)
+    ? orders.map(o => `<div class="cart-line"><div><b>주문 #${o.id}</b><small>${new Date(o.created_at).toLocaleString("ko-KR")} · ${o.status}</small></div><b>${won(o.total)}</b></div>`).join("")
+    : '<div class="empty">아직 주문 내역이 없습니다.</div>';
+
+  document.getElementById("accountContent").innerHTML = `
+    <div class="cart-line"><div>이름 / 이메일</div><b>${userProfile?.name || "-"} (${currentUser.email})</b></div>
+    <div class="cart-line"><div>연락처</div><b>${userProfile?.phone || "-"}</b></div>
+    <div class="cart-line"><div>회원 등급</div><b style="color:#c5a0ff">${userProfile?.grade || "WELCOME"}</b></div>
+    <div class="cart-line"><div>보유 포인트</div><b style="color:#f6c65b">${Number(userProfile?.points ?? 0).toLocaleString("ko-KR")}P</b></div>
+    <h3 style="margin:18px 0 6px;font-size:15px">내 주문 내역</h3>
+    <div>${orderHtml}</div>
+    <div class="modal-actions">
+      <button onclick="closeModal('accountModal')">닫기</button>
+      <button class="primary" onclick="handleLogout()">로그아웃</button>
+    </div>
+  `;
+  openModal("accountModal");
 }
 
 function addCart(id) {
@@ -279,8 +415,7 @@ function startCheckout() {
   }
   if (!currentUser) {
     closeModal("cartModal");
-    authMode("login");
-    openModal("authModal");
+    openAuthModal("login");
     toast("주문하려면 먼저 로그인해주세요.");
     return;
   }
@@ -308,297 +443,140 @@ function startCheckout() {
 
 // ③ 결제 버튼을 누르면 shop_orders 와 shop_order_items 에 저장
 async function completeOrder() {
-  const receiverName = document.getElementById("orderName").value.trim();
-  const receiverPhone = document.getElementById("orderPhone").value.trim();
-  const address = document.getElementById("shipAddress").value.trim();
-  const giftChoice = document.getElementById("giftChoice").value;
-  const payMethod = document.getElementById("payMethod").value;
-
-  if (!receiverName || !receiverPhone || !address) {
-    toast("수령인 이름, 연락처, 배송지를 모두 입력해주세요.");
+  if (!currentUser) {
+    openAuthModal("login");
+    return;
+  }
+  const validCart = cart.filter(x => products.some(p => p.id === x.id));
+  if (!validCart.length) {
+    toast("주문할 상품이 없습니다.");
     return;
   }
 
   const btn = document.getElementById("paySubmitBtn");
-  btn.disabled = true;
-  btn.textContent = "결제 처리 중...";
+  if (btn) btn.disabled = true;
 
   try {
-    const orderLines = cart.map(x => {
-      const p = products.find(prod => prod.id === x.id);
-      return {
-        product_id: p.id,
-        product_name: p.name,
-        quantity: x.qty,
-        price: p.price
-      };
-    });
+    // 동일 product_id 수량 합산 (shop_order_items 복합키 order_id, product_id 대응)
+    const groupedMap = new Map();
+    for (const item of validCart) {
+      const p = products.find(prod => prod.id === item.id);
+      if (!p) continue;
+      const prev = groupedMap.get(p.id);
+      if (prev) {
+        prev.qty += Number(item.qty || 1);
+      } else {
+        groupedMap.set(p.id, {
+          product_id: p.id,
+          qty: Number(item.qty || 1),
+          unit_price: Number(p.price || 0)
+        });
+      }
+    }
+    const groupedItems = Array.from(groupedMap.values());
+    const total = groupedItems.reduce((sum, row) => sum + row.qty * row.unit_price, 0);
 
-    const total = orderLines.reduce((s, item) => s + item.price * item.quantity, 0);
-    const earnedPoints = Math.floor(total * getRate());
-
-    // 1. shop_orders 에 주문 저장
+    // 1) shop_orders 저장
     const { data: orderData, error: orderError } = await db
-      .from('shop_orders')
-      .insert([{
+      .from("shop_orders")
+      .insert({
         user_id: currentUser.id,
-        total_amount: total,
-        status: '결제완료',
-        recipient_name: receiverName,
-        recipient_phone: receiverPhone,
-        shipping_address: address,
-        gift_choice: giftChoice,
-        payment_method: payMethod,
-        earned_points: earnedPoints
-      }])
-      .select()
+        total,
+        status: "결제완료"
+      })
+      .select("id")
       .single();
 
     if (orderError) throw orderError;
 
-    // 2. shop_order_items 에 주문 상세 저장
-    const itemsPayload = orderLines.map(item => ({
+    // 2) shop_order_items 저장
+    const orderItemsPayload = groupedItems.map(row => ({
       order_id: orderData.id,
-      product_id: item.product_id,
-      product_name: item.product_name,
-      quantity: item.quantity,
-      price: item.price
+      product_id: row.product_id,
+      qty: row.qty,
+      unit_price: row.unit_price
     }));
 
     const { error: itemsError } = await db
-      .from('shop_order_items')
-      .insert(itemsPayload);
+      .from("shop_order_items")
+      .insert(orderItemsPayload);
 
     if (itemsError) throw itemsError;
-
-    // 3. shop_profiles 의 포인트 및 누적 금액/등급 업데이트
-    const newSpent = Number(userProfile?.total_spent || 0) + total;
-    const newPoints = Number(userProfile?.points || 0) + earnedPoints;
-    const newTier = ([...tiers].reverse().find(t => newSpent >= t.min) || tiers[0]).name;
-
-    const { data: updatedProfile, error: profError } = await db
-      .from('shop_profiles')
-      .update({
-        points: newPoints,
-        total_spent: newSpent,
-        tier: newTier
-      })
-      .eq('id', currentUser.id)
-      .select()
-      .single();
-
-    if (!profError && updatedProfile) {
-      userProfile = updatedProfile;
-    } else if (userProfile) {
-      userProfile.points = newPoints;
-      userProfile.total_spent = newSpent;
-      userProfile.tier = newTier;
-    }
 
     cart = [];
     saveCart();
     closeModal("checkoutModal");
-    updateUserUI();
-    renderProducts();
-    toast(`결제 완료! ${earnedPoints.toLocaleString()}P 적립 · 사은품 증정`);
+    await fetchUserProfile(currentUser);
+    toast(`주문이 완료되었습니다! (주문번호 #${orderData.id})`);
   } catch (err) {
     console.error("주문 저장 오류:", err);
-    toast("주문 처리 중 오류가 발생했습니다: " + err.message);
-    btn.disabled = false;
-    btn.textContent = "결제 완료";
-  }
-}
-
-// ① 회원가입 · 로그인은 Supabase Auth 로 처리, 가입할 때 이름과 연락처 함께 전송
-function authMode(mode) {
-  authCurrent = mode;
-  document.getElementById("loginTab").classList.toggle("active", mode === "login");
-  document.getElementById("joinTab").classList.toggle("active", mode === "join");
-  document.getElementById("authTitle").textContent = mode === "login" ? "TechNova 회원 로그인" : "TechNova 회원가입";
-  document.getElementById("authSubmit").textContent = mode === "login" ? "로그인" : "가입하고 10,000P 받기";
-  document.getElementById("authFields").innerHTML =
-    (mode === "join"
-      ? '<div class="field"><label>이름</label><input id="authName" placeholder="이름을 입력하세요"></div>' +
-        '<div class="field"><label>연락처</label><input id="authPhone" type="tel" placeholder="010-1234-5678"></div>'
-      : '') +
-    '<div class="field"><label>이메일</label><input id="authEmail" type="email" placeholder="email@example.com"></div>' +
-    '<div class="field"><label>비밀번호</label><input id="authPassword" type="password" placeholder="비밀번호 (6자 이상)"></div>';
-}
-
-async function submitAuth() {
-  const email = document.getElementById("authEmail").value.trim();
-  const pw = document.getElementById("authPassword").value;
-  const submitBtn = document.getElementById("authSubmit");
-
-  if (!email || pw.length < 6) {
-    toast("이메일과 6자 이상의 비밀번호를 입력해주세요.");
-    return;
-  }
-
-  submitBtn.disabled = true;
-  const originText = submitBtn.textContent;
-  submitBtn.textContent = "처리 중...";
-
-  try {
-    if (authCurrent === "join") {
-      const name = document.getElementById("authName").value.trim();
-      const phone = document.getElementById("authPhone").value.trim();
-      if (!name || !phone) {
-        toast("이름과 연락처를 모두 입력해주세요.");
-        submitBtn.disabled = false;
-        submitBtn.textContent = originText;
-        return;
-      }
-
-      const { data, error } = await db.auth.signUp({
-        email: email,
-        password: pw,
-        options: {
-          data: {
-            name: name,
-            phone: phone
-          }
-        }
-      });
-
-      if (error) throw error;
-
-      // 세션이 즉시 발급된 경우 shop_profiles 에도 기본 정보 동기화
-      if (data.user) {
-        await db.from('shop_profiles').upsert({
-          id: data.user.id,
-          email: email,
-          name: name,
-          phone: phone,
-          tier: '일반',
-          points: 10000,
-          total_spent: 0
-        });
-      }
-
-      if (data.session) {
-        currentUser = data.user;
-        await fetchUserProfile(currentUser);
-        toast("가입 완료! 웰컴 포인트 10,000P가 지급되었습니다.");
-      } else {
-        toast("가입 신청 완료! 이메일 인증 후 로그인해주세요.");
-      }
-      closeModal("authModal");
-    } else {
-      const { data, error } = await db.auth.signInWithPassword({
-        email: email,
-        password: pw
-      });
-
-      if (error) throw error;
-
-      currentUser = data.user;
-      await fetchUserProfile(currentUser);
-      closeModal("authModal");
-      toast("로그인되었습니다.");
-    }
-  } catch (err) {
-    console.error("인증 오류:", err);
-    toast(err.message || "인증 처리 중 오류가 발생했습니다.");
+    toast(err.message || "주문 저장 중 오류가 발생했습니다.");
   } finally {
-    submitBtn.disabled = false;
-    submitBtn.textContent = originText;
+    if (btn) btn.disabled = false;
   }
 }
 
-function updateUserUI() {
-  const el = document.getElementById("topUser");
-  const pi = document.getElementById("pointInfo");
-  const sideBtn = document.getElementById("sideAuthBtn");
-
-  if (currentUser && userProfile) {
-    const t = getTierInfo();
-    const displayName = userProfile.name || currentUser.email;
-    const points = Number(userProfile.points || 0);
-    const spent = Number(userProfile.total_spent || 0);
-
-    el.innerHTML = `${displayName}님 (${t.name})　|　<button onclick="logout()" style="background:none;color:#c5a5ff">로그아웃</button>`;
-    pi.innerHTML = `<b style="color:#fff">${displayName}</b> · ${t.name} 회원<br>보유 포인트 <b style="color:#c4a2ff">${points.toLocaleString()}P</b><br>누적 구매 ${won(spent)}<br>적립률 ${Math.round(t.rate * 100)}%`;
-    document.getElementById("accountBtn").textContent = "♙ " + displayName;
-    if (sideBtn) {
-      sideBtn.textContent = "로그아웃";
-      sideBtn.onclick = logout;
-    }
-  } else {
-    el.innerHTML = `<button onclick="authMode('login');openModal('authModal')" style="background:none;color:inherit">로그인</button>　|　<button onclick="authMode('join');openModal('authModal')" style="background:none;color:inherit">회원가입</button>　|　고객센터`;
-    pi.textContent = "로그인 후 나의 포인트와 등급을 확인하세요.";
-    document.getElementById("accountBtn").textContent = "♙ 마이페이지";
-    if (sideBtn) {
-      sideBtn.textContent = "로그인 / 회원가입";
-      sideBtn.onclick = () => { authMode('login'); openModal('authModal'); };
-    }
-  }
-}
-
-async function logout() {
-  await db.auth.signOut();
-  currentUser = null;
-  userProfile = null;
-  updateUserUI();
-  renderProducts();
-  toast("로그아웃되었습니다.");
-}
-
-function search() {
-  renderProducts();
-  document.getElementById("productsSection").scrollIntoView({ behavior: "smooth" });
-}
-function showSlide(n) {
-  let slides = [...document.querySelectorAll(".hero-slide")];
-  let dots = [...document.querySelectorAll("#heroDots button")];
-  slide = (n + slides.length) % slides.length;
+// 슬라이더 및 이벤트 바인딩
+function showSlide(idx) {
+  const slides = document.querySelectorAll(".hero-slide");
+  const dots = document.querySelectorAll("#heroDots button");
+  if (!slides.length) return;
+  slide = (idx + slides.length) % slides.length;
   slides.forEach((s, i) => s.classList.toggle("active", i === slide));
   dots.forEach((d, i) => d.classList.toggle("on", i === slide));
 }
 
-document.getElementById("prevSlide").onclick = () => showSlide(slide - 1);
-document.getElementById("nextSlide").onclick = () => showSlide(slide + 1);
-document.querySelectorAll("#heroDots button").forEach((d, i) => d.onclick = () => showSlide(i));
-setInterval(() => showSlide(slide + 1), 5500);
+document.getElementById("prevSlide").addEventListener("click", () => showSlide(slide - 1));
+document.getElementById("nextSlide").addEventListener("click", () => showSlide(slide + 1));
+document.querySelectorAll("#heroDots button").forEach((d, i) => d.addEventListener("click", () => showSlide(i)));
+setInterval(() => showSlide(slide + 1), 5000);
 
-document.querySelectorAll(".nav [data-cat]").forEach(b => b.onclick = () => setCategory(b.dataset.cat));
-document.querySelectorAll(".filter[data-sort]").forEach(b => b.onclick = () => {
-  sortMode = b.dataset.sort;
-  document.querySelectorAll(".filter[data-sort]").forEach(x => x.classList.toggle("active", x === b));
-  renderProducts();
+document.querySelectorAll(".nav [data-cat]").forEach(btn => {
+  btn.addEventListener("click", () => setCategory(btn.dataset.cat));
 });
-document.getElementById("searchBtn").onclick = search;
-document.getElementById("searchInput").addEventListener("keydown", e => { if (e.key === "Enter") search(); });
-document.getElementById("cartBtn").onclick = () => { renderCart(); openModal("cartModal"); };
-document.getElementById("accountBtn").onclick = () => {
-  if (currentUser && userProfile) {
-    toast(`${userProfile.name}님 (${getTierInfo().name}) · ${Number(userProfile.points || 0).toLocaleString()}P 보유`);
-  } else {
-    authMode("login");
-    openModal("authModal");
-  }
-};
-document.getElementById("memberNav").onclick = () => document.getElementById("membership").scrollIntoView({ behavior: "smooth" });
-document.getElementById("authSubmit").onclick = submitAuth;
-document.querySelectorAll(".modal-backdrop").forEach(m => m.addEventListener("click", e => { if (e.target === m) m.classList.remove("show"); }));
+document.getElementById("memberNav").addEventListener("click", () => {
+  document.getElementById("membership").scrollIntoView({ behavior: "smooth" });
+});
+document.querySelectorAll(".filters [data-sort]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filters [data-sort]").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    sortMode = btn.dataset.sort;
+    renderProducts();
+  });
+});
+document.getElementById("searchBtn").addEventListener("click", renderProducts);
+document.getElementById("searchInput").addEventListener("input", renderProducts);
+document.getElementById("cartBtn").addEventListener("click", () => {
+  renderCart();
+  openModal("cartModal");
+});
+document.getElementById("accountBtn").addEventListener("click", () => {
+  if (currentUser) openAccountModal();
+  else openAuthModal("login");
+});
+document.getElementById("authSubmit").addEventListener("click", handleAuthSubmit);
+
+document.querySelectorAll(".modal-backdrop").forEach(backdrop => {
+  backdrop.addEventListener("click", e => {
+    if (e.target === backdrop) backdrop.classList.remove("show");
+  });
+});
 
 // 초기 실행 및 세션 동기화
-async function initApp() {
-  authMode("login");
+(async function init() {
   saveCart();
+  authMode("login");
   await loadProducts();
-
   const { data: { session } } = await db.auth.getSession();
   currentUser = session?.user || null;
   await fetchUserProfile(currentUser);
 
-  db.auth.onAuthStateChange(async (_event, session) => {
-    currentUser = session?.user || null;
+  db.auth.onAuthStateChange(async (_event, nextSession) => {
+    currentUser = nextSession?.user || null;
     await fetchUserProfile(currentUser);
   });
-}
-
-initApp();
+})();
 </script>
 </body>
 </html>
